@@ -3,6 +3,7 @@ const jwt = require("jsonwebtoken");
 const Reserva = require("../models/reserva");
 const User = require("../models/users");
 const mongoose = require("mongoose");
+const cloudinary = require("../config/cloudinary");
 
 const registerUser = async (req, res) => {
     try {
@@ -313,6 +314,10 @@ const deleteUser = async (req, res) => {
             return res.status(404).json({
                 message: "Usuario no encontrado",
             });
+        }
+
+        if (user.imagePublicId) {
+            await cloudinary.uploader.destroy(user.imagePublicId);
         }
 
         await Reserva.deleteMany({ usuario: id });

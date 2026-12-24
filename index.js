@@ -14,6 +14,14 @@ app.use(cors());
 app.use("/api/reservas", reservaRoutes);
 app.use("/api/users", userRoutes);
 
+app.use((error, req, res, next) => {
+    console.error(error);
+    return res.status(error.status || error.http_code || 500).json({
+        message: "Error en el servidor",
+        error: error.message || "Error desconocido",
+    });
+});
+
 
 
 app.listen(3000, () => {
