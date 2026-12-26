@@ -141,20 +141,20 @@ src/
   routes/
     reservaRoutes.js
     userRoutes.js
-  utlis/
+  utils/
     seed.js
 ```
 
 
 ## Por qué hice este proyecto y qué aprendí:
 
-- Elegi este proyecto de reserva por que gran parte de mi vida me dedique a la hotelería por muchos años y me hizo bastante ilusion crear un proyecto como este y la verdad mucha ilucion y motivacion ver como estoy avanzando a lo largo de mi vida y el cambio grande que estoy haciedo con este Master 💓.
+- Elegí desarrollar este proyecto de reservas porque dediqué gran parte de mi vida a la hotelería, un sector que significa mucho para mí. Crear esta aplicación ha sido una experiencia muy especial: me llena de ilusión y motivación ver cuánto he avanzado y el gran cambio que estoy logrando con este máster 💓.
 
-- La verdad he aprendido mucho con este proyecto y me encantado ! pero si que es verdad que me ha costado un poco ya que es un proyecto con bastantes requisitos pero eso es lo que me a motivado conseguir todo los requisitos me a hecho ver muchas cosas, organizar, saber bien donde va cada estructura de codigo importar, exportar archivos y sobre todo probar cada configuracion que ido haciendo a lo largo de proyecto con postman.
+- Este proyecto me ha permitido aprender muchísimo y también lo he disfrutado. Aunque supuso un reto por la cantidad de requisitos, eso me motivó a completarlos. Durante el desarrollo aprendí a organizar mejor el código, a estructurar el proyecto y a gestionar las importaciones y exportaciones entre archivos. Además, probé los endpoints y las funcionalidades con Postman, lo que me ayudó a comprobar cada avance y a entender mejor cómo funciona la aplicación.
 
-- La mayoria de cosas no entendia mucho al principio ya que era mucha infomacion al princpio, no estar acostumbrado, pero a medida que he ido agrandando el proyecto me dado cuentas de muchas cosas que antes no me daba y la verdad me a hecho muchas ilusion entender mas conceptos de su funcionameinto 😳.
+- Al principio, muchos conceptos me resultaban difíciles de entender, tanto por la cantidad de información como porque no estaba acostumbrado a trabajar con ellos. A medida que fui avanzando y el proyecto fue creciendo, empecé a conectar ideas y a comprender cosas que antes pasaba por alto. Me ha hecho mucha ilusión aprender y entender mejor cómo funcionan estos conceptos. 😳
 
-- si que es verdad que ciertas metodos no las entiendo del todo bien pero voy estudiando  todos los dias hasta entenderlo bien bien!!, me A GUSTADO MUCHO ESTE PROYECTO!.
+- Aunque todavía hay algunos métodos que no comprendo del todo, sigo estudiando cada día para entenderlos mejor. ¡Me ha gustado mucho desarrollar este proyecto!
 
 
-- Un saludo santi!! me gusto mucho que fueras tu el que corigiera los proyecto. @@@@
+- ¡Un saludo, Santi! Me ha hecho mucha ilusión que hayas sido tú quien revisara mi proyecto. ¡Muchas gracias por tus comentarios y por ayudarme a seguir aprendiendo!
