@@ -148,7 +148,7 @@ src/
 
 ## Por qué hice este proyecto y qué aprendí:
 
-- Elegí desarrollar este proyecto de reservas porque dediqué gran parte de mi vida a la hotelería, un sector que significa mucho para mí. Crear esta aplicación ha sido una experiencia muy especial: me llena de ilusión y motivación ver cuánto he avanzado y el gran cambio que estoy logrando con este máster 💓.
+- Elegí desarrollar este proyecto de reservas porque dediqué gran parte de mi vida a la hostelería, un sector que significa mucho para mí. Crear esta aplicación ha sido una experiencia muy especial: me llena de ilusión y motivación ver cuánto he avanzado y el gran cambio que estoy logrando con este máster 💓.
 
 - Este proyecto me ha permitido aprender muchísimo y también lo he disfrutado. Aunque supuso un reto por la cantidad de requisitos, eso me motivó a completarlos. Durante el desarrollo aprendí a organizar mejor el código, a estructurar el proyecto y a gestionar las importaciones y exportaciones entre archivos. Además, probé los endpoints y las funcionalidades con Postman, lo que me ayudó a comprobar cada avance y a entender mejor cómo funciona la aplicación.
 
