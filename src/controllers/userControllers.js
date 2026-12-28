@@ -94,7 +94,7 @@ const loginUser = async (req, res) => {
     const token = jwt.sign(
         { id: user._id },
         process.env.JWT_SECRET,
-        { expiresIn: "7d" }
+        { expiresIn: "10d" }
     );
 
     return res.status(200).json({
